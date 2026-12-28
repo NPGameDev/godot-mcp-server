@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- ws moves from 8.21.0 to 8.23.0, outside the affected range of
+  [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr): a peer that floods
+  a connection with pings could exhaust the server's memory. The server connects only to
+  Godot on your own machine. 1.1.2 pinned an affected version, so every install carried it.
+
 ## [1.1.2] - 2026-10-29
 
 ### Fixed
